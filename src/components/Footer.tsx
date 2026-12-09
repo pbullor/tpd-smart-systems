@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ExternalLink, Mail } from "lucide-react";
+import { Instagram, ExternalLink, Mail } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -78,6 +78,17 @@ export default function Footer() {
                   >
                     <ExternalLink size={14} strokeWidth={1.5} />
                     LinkedIn
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://instagram.com/tpdsmart"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 text-sm text-tpd-text-muted hover:text-white transition-colors duration-200"
+                  >
+                    <Instagram size={14} strokeWidth={1.5} />
+                    Instagram
                   </a>
                 </li>
               </ul>
