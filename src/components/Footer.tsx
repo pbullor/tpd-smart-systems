@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { ExternalLink, Mail } from "lucide-react";
 
 export default function Footer() {
@@ -101,9 +102,18 @@ export default function Footer() {
             &copy; {new Date().getFullYear()} TPD Smart Systems. Todos los
             derechos reservados.
           </p>
-          <p className="text-xs text-tpd-text-dim">
-            Buenos Aires, Argentina
-          </p>
+          <div className="flex items-center gap-4">
+            <Link
+              href="/privacy"
+              className="text-xs text-tpd-text-dim hover:text-white transition-colors duration-200"
+            >
+              Política de Privacidad
+            </Link>
+            <span className="text-tpd-border">|</span>
+            <p className="text-xs text-tpd-text-dim">
+              Buenos Aires, Argentina
+            </p>
+          </div>
         </div>
       </div>
     </footer>
