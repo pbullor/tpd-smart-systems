@@ -67,6 +67,9 @@ export const metadata: Metadata = {
       "Soluciones tecnológicas para conectar, automatizar y administrar espacios físicos inteligentes. Smart Lockers, ESL, Access Control y plataforma IoT.",
     images: ["/og-image.png"],
   },
+  other: {
+    "facebook-domain-verification": "rbyjjclo1mnjxrrm5i4cglguq7spjj",
+  },
   robots: {
     index: true,
     follow: true,
